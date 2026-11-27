@@ -1,5 +1,11 @@
 # 321worklife
 
+## …-wl1127（新增韓語、日語、印尼語、宿霧語）
+- 新增 ko.html／ja.html／id.html／ceb.html 四個語言頁（與 index.html 共用同一份進度 `worklife321_v1`），52 週課程、60 個案例與全部介面都已翻譯；右上角 🌐 下拉選單可在 繁／简／EN／한／日／ID／CEB 之間切換。
+- 經文取自 321 互動聖經（韓 개역한글、日 口語訳、印尼 AYT、宿霧 Door43 ULB）；小智回答依各語言回覆；朗讀語音：韓 InJoon／SunHi／Hyunsu、日 Keita／Nanami／Daichi、印尼 Ardi／Gadis、宿霧 Angelo／Blessica。
+- 以 AI 翻譯，尚未經母語者校閱；散文中的經文引句為意譯，不保證與聖經版本逐字相同。
+- sw.js 預快取新頁；語言頁各自用自己的快取鍵（不再互蓋 index.html）。`?lang321=ko|ja|id|ceb` 會直接帶到對應語言頁。
+
 ## …-lg1111（由空中團契／小智問答帶入語言）
 - 支援 ?lang321= 由空中團契／小智問答帶入語言：網址帶 `?lang321=zh|zs|en|ko|ja|id|ceb` 開啟時，本 App 直接切換成同一語言（支援：zh、zs、en；不支援的語言改用 English），並記住這個選擇；網址上的參數隨即移除。沒有參數時一切照舊。
 
