@@ -1,5 +1,7 @@
 # 321worklife
 
+> **1.0.10050122-gx10171750-gxa1019-vp1023-cr1031-ws3-fs1103-xz1103-au1103-xzm1103-rf1105-fw1105hpar-cs1109-nv1109-lg1111-wl1127-st1205**：小智回答改為「邊寫邊顯示」（串流）：送出後第一個字一到就開始顯示，不必等整段回完；被截斷時續寫那一次也邊寫邊顯示；Worker 回 JSON 時自動退回原本的一次顯示。回答內容與提示詞未改。
+
 ## …-wl1127（新增韓語、日語、印尼語、宿霧語）
 - 新增 ko.html／ja.html／id.html／ceb.html 四個語言頁（與 index.html 共用同一份進度 `worklife321_v1`），52 週課程、60 個案例與全部介面都已翻譯；右上角 🌐 下拉選單可在 繁／简／EN／한／日／ID／CEB 之間切換。
 - 經文取自 321 互動聖經（韓 개역한글、日 口語訳、印尼 AYT、宿霧 Door43 ULB）；小智回答依各語言回覆；朗讀語音：韓 InJoon／SunHi／Hyunsu、日 Keita／Nanami／Daichi、印尼 Ardi／Gadis、宿霧 Angelo／Blessica。
